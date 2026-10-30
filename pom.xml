@@ -7,7 +7,7 @@
     <groupId>io.github.arieslab</groupId>
     <artifactId>jnose-core</artifactId>
     <packaging>jar</packaging>
-    <version>0.9.4</version>
+    <version>0.9.5</version>
     <name>jnose-core</name>
     <description>Java library for automatic Test Smells detection in JUnit test code</description>
     <url>https://github.com/arieslab/jnose-core</url>
@@ -98,9 +98,17 @@
                 <inherited>true</inherited>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.13.0</version>
+                <version>3.14.0</version>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.ow2.asm</groupId>
+                        <artifactId>asm</artifactId>
+                        <version>9.7.1</version>
+                    </dependency>
+                </dependencies>
                 <configuration>
-                    <release>25</release>
+                    <source>22</source>
+                    <target>22</target>
                     <encoding>UTF-8</encoding>
                     <showWarnings>true</showWarnings>
                     <showDeprecation>true</showDeprecation>

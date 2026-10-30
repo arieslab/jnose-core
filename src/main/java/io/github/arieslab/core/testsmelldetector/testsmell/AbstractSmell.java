@@ -12,9 +12,10 @@ import java.util.List;
 public abstract sealed class AbstractSmell permits
     AssertionRoulette, ConditionalTestLogic, ConstructorInitialization,
     DefaultTest, DependentTest, DuplicateAssert, EagerTest, EmptyTest,
-    ExceptionCatchingThrowing, GeneralFixture, IgnoredTest, LazyTest,
-    MagicNumberTest, MysteryGuest, PrintStatement, RedundantAssertion,
-    ResourceOptimism, SensitiveEquality, SleepyTest, UnknownTest, VerboseTest {
+    ExceptionCatchingThrowing, ForTestOnly, GeneralFixture, IgnoredTest,
+    IndirectTest, LazyTest, MagicNumberTest, MysteryGuest, PrintStatement,
+    RedundantAssertion, ResourceOptimism, SensitiveEquality, SleepyTest,
+    TestCodeDuplication, TestRunWar, UnknownTest, VerboseTest {
     private final String smellName;
     protected final List<SmellyElement> smellyElementList;
     protected VoidVisitorAdapter<Void> classVisitor;

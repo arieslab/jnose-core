@@ -70,6 +70,18 @@ public interface Config {
     /** @return true to enable Magic Number Test detection */
     boolean magicNumberTest();
 
+    /** @return true to enable Test Run War detection */
+    default boolean testRunWar() { return true; }
+
+    /** @return true to enable Indirect Test detection */
+    default boolean indirectTest() { return true; }
+
+    /** @return true to enable For Test Only detection */
+    default boolean forTestOnly() { return true; }
+
+    /** @return true to enable Test Code Duplication detection */
+    default boolean testCodeDuplication() { return true; }
+
     /**
      * Maximum number of statements allowed before a test is considered verbose.
      * @return max statement threshold

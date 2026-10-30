@@ -47,7 +47,11 @@ public class TestSmellDetector {
         if(config.generalFixture()) testSmells.add(new GeneralFixture());
         if(config.mysteryGuest()) testSmells.add(new MysteryGuest());
         if(config.printStatement()) testSmells.add(new PrintStatement());
-        if(config.dependentTest())testSmells.add(new DependentTest());
+        if(config.dependentTest()) testSmells.add(new DependentTest());
+        if(config.testRunWar()) testSmells.add(new TestRunWar());
+        if(config.indirectTest()) testSmells.add(new IndirectTest());
+        if(config.forTestOnly()) testSmells.add(new ForTestOnly());
+        if(config.testCodeDuplication()) testSmells.add(new TestCodeDuplication());
     }
 
     /**
@@ -72,10 +76,11 @@ public class TestSmellDetector {
         return List.of(
                 "Assertion Roulette", "Conditional Test Logic", "Constructor Initialization",
                 "Default Test", "Dependent Test", "Duplicate Assert", "Eager Test",
-                "EmptyTest", "Exception Catching Throwing", "General Fixture",
-                "IgnoredTest", "Lazy Test", "Magic Number Test", "Mystery Guest",
+                "EmptyTest", "Exception Catching Throwing", "For Test Only", "General Fixture",
+                "IgnoredTest", "Indirect Test", "Lazy Test", "Magic Number Test", "Mystery Guest",
                 "Print Statement", "Redundant Assertion", "Resource Optimism",
-                "Sensitive Equality", "Sleepy Test", "Unknown Test", "Verbose Test"
+                "Sensitive Equality", "Sleepy Test", "Test Code Duplication", "Test Run War",
+                "Unknown Test", "Verbose Test"
         );
     }
 
